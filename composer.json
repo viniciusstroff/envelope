@@ -3,7 +3,8 @@
   "description": "Sistema de templates e envio de e-mails (Envelope)",
   "type": "library",
   "require": {
-    "php": "^8.4"
+    "php": "^8.4",
+    "phpmailer/phpmailer": "^7.0.0"
   },
   "require-dev": {
     "pestphp/pest": "^4.0",
@@ -21,7 +22,8 @@
     }
   },
   "scripts": {
-    "test": "pest tests"
+    "test": "pest tests",
+    "t": "php pest"
   },
   "minimum-stability": "stable",
   "prefer-stable": true,
