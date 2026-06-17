@@ -8,6 +8,7 @@ services:
     container_name: envelope_app
     volumes:
       - .:/opt/envelope
+    # user: "${UID}:${GID}"
     ports:
       - "9003:9003" # porta do Xdebug
     environment:
